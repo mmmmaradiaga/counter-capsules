@@ -1,4 +1,4 @@
-import { PauseIcon, PlayIcon, RotateCcwIcon } from "lucide-react";
+import { PauseIcon, PlayIcon } from "lucide-react";
 import { Button } from "../ui/button"
 import { useState } from "react";
 
